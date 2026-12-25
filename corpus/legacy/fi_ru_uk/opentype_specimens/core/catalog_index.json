@@ -1,0 +1,5736 @@
+{
+  "schema": "ai-font-manifest/v2-carpet",
+  "root": "E:\\资料\\字体",
+  "total_folders": 490,
+  "total_font_files": 2494,
+  "category_file_counts": {
+    "archive-misc": 536,
+    "code-mono": 66,
+    "design-assets": 1094,
+    "doc-editorial": 427,
+    "ui-sans": 371
+  },
+  "folders": [
+    {
+      "category": "archive-misc",
+      "path": "archive-misc",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "saint.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 18,
+      "sample": "AWAVEFont_Italics-Regular（商免）.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/(免商)Poppins-Complete",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 18,
+      "sample": "Poppins-Black.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/(非商)Futura Condensed Extra Bold",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "Futura Condensed Extra Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Beast-Mode-Suite(非商)",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 7,
+      "sample": "BeastMode-7.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/DINCOROS 免费",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "DINCOROS-Black-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Fitalia 免费",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Fitalia-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Gilroy（只有两个字重免费，建议当非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 12,
+      "sample": "Gilroy-ExtraBoldItalic-10.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Google_Sans_Flex(商免)",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "GoogleSansFlex-VariableFont_GRAD,ROND,opsz,slnt,wdth,wght.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Google_Sans_Flex(商免)/static",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 45,
+      "sample": "GoogleSansFlex_120pt-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Impact（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "impact-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Inter Tight_100font(商免)/ttf",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 18,
+      "sample": "InterTight-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Inter Tight_100font(商免)/variable",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "InterTight-Italic[wght].ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/ITC Avant Garde Gothic Bold（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "ITC Avant Garde Gothic Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Morganite（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 18,
+      "sample": "Morganite-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/muscular_strength（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "MUSCULAR STRENGTH Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Original（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "Original-by-fnkfrsh-1.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/poster-compressed（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "PosterCompressed-Italic.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/Robson_Dfonts.org（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 8,
+      "sample": "Robson-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/（个人）Art",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "(个人)art.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/（免商）good-times",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Good Times Rg.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/（商免）big-noodle-titling-font",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Bignoodletitling-8ojz.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/（商免）perspire-font",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Perspire-DGXE.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/en黑体无衬线/（商免）Timeburner-37005857",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Timeburner Bold.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "上首至尊书法体.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/NiHeWoDeLangManYuZhou",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "你和我的浪漫宇宙（非商）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/字库星球飞扬体2.0-v2.00",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "字库星球飞扬体.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/字魂剑气手书（Sl个人商用）",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "字魂剑气手书.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/权衡度量简体-v1.00",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "QuanHengDuLiang-v0.1.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/钟齐流江毛笔草体",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Liu Jian Mao Cao.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/书法/阿里妈妈刀隶体-v1.001（商免）",
+      "tags": [
+        "calligraphy",
+        "zh-brush"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "AlimamaDaoLiTi.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/像素/ark-pixel-font-10px-monospaced-ttc-v2025.01.06（免商）",
+      "tags": [
+        "pixel",
+        "retro-ui",
+        "game"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "ark-pixel-10px-monospaced.ttc"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/像素/ark-pixel-font-12px-monospaced-ttf-v2025.07.21",
+      "tags": [
+        "pixel",
+        "retro-ui",
+        "game"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-12px-monospaced-ja.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/像素/bm-space-font-1736154225-0（非商）",
+      "tags": [
+        "pixel",
+        "retro-ui",
+        "game"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "bmspa.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/像素/ipix_12pt_0_4（非商免，字库不全）",
+      "tags": [
+        "pixel",
+        "retro-ui",
+        "game"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "ipix_12px.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/古体",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "闻道水云篆.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/思源宋体/Japanese",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerif-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/思源宋体/Korean",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifK-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/思源黑体/KR",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSansKR-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Aamonoline-2（商免）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/asgardhian-a-signature-style-handwriting-script（非商）",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "non-commercial",
+      "count": 4,
+      "sample": "Asgardhian Swashes.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/Australia_Belmonte（非商）",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "Australia_Belmonte.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/bastliga-one（商免）",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Bastliga One.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/Caroni（商免）",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Caroni-Regular-2.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/（免商手写体）scriptina",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "SCRIPALT.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/（免商）Arnitta-Callina-2967068",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Arnitta Callina.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/手写/（免商）Callifornia-13393143",
+      "tags": [
+        "handwriting",
+        "signature"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Callifornia.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "FZ DIGITAL 3 EX(非商).ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/Quiet-Typer",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "QuietTyper-1（非）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "【大正活字】以梅明朝为基础，同时混合了源云明朝等字体.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/【ORADANO Mincho 明朝】日本铅字印刷效果字体，适合平面设计_副本",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "OradanoGSRR.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/【寒蝉活宋体】模拟活字印刷，复古的字形，斑驳的纹理",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "ChillHuoSong_F_Bold(1).otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/【寒蝉活黑体】模拟活字印刷，复古的字形，斑驳的纹理",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "ChillHuoGothic_F_Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/【汇文明朝体】一款比较原滋原味的旧铅字印刷风格字体_副本",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "汇文明朝体.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/【香萃打字机体】一款笔画模仿打字机洇墨效果的宋体字体",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 3,
+      "sample": "香萃打字机体 W15.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/京華老宋体：一款北京新华字模厂1日61-1体的数字化重生的字体",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "京華老宋体2.0.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/汇文筑地五号明朝体：汇文筑地五号明朝体是百度“旧字形吧”吧主天王帝廷制作的一款可以免费商用的铅印风古籍复刻字体。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "汇文筑地五号明朝体1.0.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体中文/黄令东齐伋体复刻：这是一款充满了古典气质的，可媲美康熙字典体的字体，",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "qiji-combo.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "1942 Report 是一种独特而与众不同的打字机字体，非常适合更具创意或艺术性的设计项目。.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/adler",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Adler.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/carbontype",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "carbon.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/courier-prime",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 4,
+      "sample": "Courier Prime Bold Italic.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/Harting由于其不规则的阴影，哈廷看起来就像是一台快没墨的打字机",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Harting_plain.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/jmh-typewriter如果你追求经典的外观，那么这款字体是最佳选择。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 8,
+      "sample": "JMH Typewriter-Black.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/junkos-typewriter",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "junkos typewriter.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/Kingthings 试用版 通过不均匀的基线和略微倾斜的字母，重现了真实打字机文本的不均匀外观",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Kingthings_Trypewriter_2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/latin-modern-mono (1)",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 20,
+      "sample": "lmmono10-italic.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/rm-typerighter-old字体的整体圆润度和略微不均匀的刻字使其不会显得过于传统——使其成为更现代的设计的绝佳选择。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "rm_typerighter_old.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/typewrong如果您想要具有更大胆外观和感觉的传统打字机风格，Typewrong Smudged 可以满足您的需求。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "typwrng.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/Underwood-Champion一种略带自然质感的打字机字体。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "underwood_champion.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/veteran-typewriter其外观与 Secret Typewriter 相同——只是每个字母之间的间距稍微大一些。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "veteran typewriter.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/免费商用打字机字体英文/zai-consul如果您想在设计中呈现更前卫、更大胆的外观，这绝对是您想要考虑的字体。",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "zai_ConsulPolishTypewriter.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/打字机/（免商）got-heroin/GotHeroin",
+      "tags": [
+        "typewriter",
+        "retro",
+        "editorial"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Got_Heroin（商免）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "check-license",
+      "count": 10,
+      "sample": "Baskerville Old Face SC D Regular.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/BebasNeue（商免）",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "BebasNeue-Bold.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/Jovanny Lemonad - Bender（商免）",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "commercial-free",
+      "count": 8,
+      "sample": "Jovanny Lemonad - Bender-Black.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/M56DLITE_1（非商）",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "M56DBOLD_0.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/Oswald(商免)",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "Oswald-Bold.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/Synthview - Novecentowide（商免）",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "Synthview - Novecentowide-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/方舟常见英文字体/TrajanPro3（非商）",
+      "tags": [
+        "hud",
+        "poster",
+        "condensed-en"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "TrajanPro3-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/日文/Gisshiri 紧凑型日文字体/Gisshiri 紧凑型日文字体/字体包 Gisshiri 0.5beta",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Gisshiri.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Square Space Free.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/(免商)Terano-27787008",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "commercial-free",
+      "count": 4,
+      "sample": "Terano Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/behance-68394123b81d6(非商)",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "Maratype.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Display/Condensed/TTF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 5,
+      "sample": "HitmarkerCondensed-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Display/Normal/TTF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 5,
+      "sample": "HitmarkerNormal-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Display/VF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "Hitmarker-VF.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Display/Wide/TTF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 5,
+      "sample": "HitmarkerWide-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Text/TTF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 4,
+      "sample": "HitmarkerText-Bold.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/使命召唤-Hitmarker（非商）/Text/VF",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "HitmarkerText-VF.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/终末地",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "orbitron-bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/（个人）Agrafa_Hairline",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "agrafa-hairline.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/（免商）perfect-dark-brk",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "pdark.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/机能风/（商免）Revolution-44159507",
+      "tags": [
+        "scifi",
+        "mecha",
+        "hud"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Revolution Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/楷体",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "上首羽刃体.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/电子屏/DS-Digital",
+      "tags": [
+        "digital-led",
+        "hud"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "DS-DIGI-1.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/电码特型字体/Code-128（条形码字体）",
+      "tags": [
+        "barcode",
+        "morse",
+        "special"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "code128-1（条形码字体）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/电码特型字体/morse-code",
+      "tags": [
+        "barcode",
+        "morse",
+        "special"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "全矩形 摩斯密码 （免费）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/电码特型字体/morso-kode-font 摩斯密码 （免费）",
+      "tags": [
+        "barcode",
+        "morse",
+        "special"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "morso-kode-font 摩斯密码 （免费）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/电码特型字体/摩斯密码（免费）",
+      "tags": [
+        "barcode",
+        "morse",
+        "special"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "摩斯密码（免费）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/艺术字",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Road_Rage.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/艺术字/Playlist-Script（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "Playlist-Script-2.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/英文变体",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Typo-Draft-Demo-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 9,
+      "sample": "ELEPHNT(非商).TTF"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/(商免)Wordan-8061604",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Wordan.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/ade-display 免费",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Ade-Display.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/atonic(商免)",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "atonic.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Aulion（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "AulionDemoItalic-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/centers_george 非商",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 2,
+      "sample": "Centers George.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/dutch801-xbd-bt(个人商免)",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 4,
+      "sample": "du801ebd.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/King-s-Gambit 非商",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "kingsgmb-1.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Mogan-63044672 免费",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Mogan.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Otto Attack Type 免费",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "OTTOATTACTYPE.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Playfair_Display(商免)",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "PlayfairDisplay-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Playfair_Display(商免)/static",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 12,
+      "sample": "PlayfairDisplay-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Playfair_Display（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "PlayfairDisplay-Italic-VariableFont_wght.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Playfair_Display（商免）/static",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 12,
+      "sample": "PlayfairDisplay-Black.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Rondal（免商）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 3,
+      "sample": "RondalBold-3.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/Times-Newer-Roman-Regular非商",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "TimesNewerRoman-Regular-2.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/（免商）Bridger-87241933",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Bridger.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/（免商）Kingdom-17800196",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Kingdom Regular.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/（商免）Raclie-114311907",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Raclie.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/en/（商免）Sok-Brubah-67027509",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Sok Brubah.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/哥特",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Aaksaraan Pipikktoriaan（商免）.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/哥特/hangyaku-font",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Hangyaku-G3rpg.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/哥特/（商免）Black-Diamond-28675349",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "Black Diamond.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 11,
+      "sample": "A1MinchoStd-Bold.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/(商免)FeiHuaSongTi",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "FeiHuaSongTi-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/AaZhiYunTi(非商)",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "AaZhiYunTi-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/ms-pmincho-MingChaoTi（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "MS-PMincho-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/TaiWanMingTi",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "TaiWanMingTicwTeXMing-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/仙人掌明體_猫啃网（商免）/仙人掌明體",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "仙人掌明體.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/思印宋-v1.00",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SiyinSong-Regular.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/猴尊宋体2.001（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "猴尊宋体.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/衬线/宋体/造字工房黄金时代（非商）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 1,
+      "sample": "ZaoZiGongFangHuangJinShiDai-FeiShangYong-CuTi-1.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 13,
+      "sample": "Blix-Medium（商免）.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/42款VD-Logo字体系列（非商日文，建议只装几个）",
+      "tags": [
+        "general"
+      ],
+      "license": "non-commercial",
+      "count": 42,
+      "sample": "VD LOGO JR Std BK.TTF"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/AlimamaFangYuanTiVF（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "AlimamaFangYuanTiVF-Thin.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/ChuangKeTieJinGangTi（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "ChuangKeTieJinGangTi-2.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/JingNanBoBoHei（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "JingNanBoBoHei-Bold-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/PangMenZhengDaoXiXianTi（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "PangMenZhengDaoXiXianTi-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/ZhanKuWenYiTi（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "ZhanKuWenYiTi-2.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/上海摩登体-Licensed-Package(商免)",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "ShanghaiModeng.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/抖音美好体-v1.01",
+      "tags": [
+        "general"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "DouyinSansBold.ttf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/胡晓波真帅体（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "HuXiaoBoZhenShuaiTi-2.otf"
+    },
+    {
+      "category": "archive-misc",
+      "path": "archive-misc/黑体变体/阿里妈妈数黑体（商免）",
+      "tags": [
+        "general"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "AlimamaShuHeiTi-Bold.otf"
+    },
+    {
+      "category": "code-mono",
+      "path": "code-mono/geist-mono",
+      "tags": [
+        "code",
+        "monospace",
+        "terminal",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 18,
+      "sample": "GeistMono-Black.ttf"
+    },
+    {
+      "category": "code-mono",
+      "path": "code-mono/ibm-plex-mono",
+      "tags": [
+        "code",
+        "monospace",
+        "terminal",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 16,
+      "sample": "IBMPlexMono-Bold.ttf"
+    },
+    {
+      "category": "code-mono",
+      "path": "code-mono/jetbrains-mono",
+      "tags": [
+        "code",
+        "monospace",
+        "terminal",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 16,
+      "sample": "JetBrainsMono-Bold.ttf"
+    },
+    {
+      "category": "code-mono",
+      "path": "code-mono/maple-mono-nf-cn",
+      "tags": [
+        "code",
+        "mono",
+        "zh-en-2to1",
+        "nerd-font",
+        "ligatures",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 16,
+      "sample": "MapleMono-NF-CN-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/1.I Really Like You",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "Angelia Beauty.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/10.来自星星",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Quick Love.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/11.Popcorn",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "DX회전목마Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/12.DREAM",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "Darling Coffee.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/2.Magnetic",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "KRATER.TTF"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/3.POP!",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "Glossy Sheen Shine DEMO.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/4.Like!",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "Candy Beans.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/5.ポーズ(Pose)",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "Buildings and under the railway.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/6.一千零一夜",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Aa百物语.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/7.试试看",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "210 Haesol R.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/8.99次我爱他",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Aa日系软萌甜心体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/cute-display/9.FREAK",
+      "tags": [
+        "cute",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 5,
+      "sample": "2Peas Gift.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0001 仲春仿宋｜Sotyr Fangsong/版本 V0.100 - 2025.05.02",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "SotyrFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0001 仲春仿宋｜Sotyr Fangsong/版本 V0.160 - 2025.06.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SotyrFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0002 汇文仿宋｜Huiwen-Fangsong/版本 V1.001 - 2024.10.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文仿宋v1.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0002 汇文仿宋｜Huiwen-Fangsong/版本 V老版本",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文仿宋.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.106 - 2023.08.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.107 - 2023.08.27",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.108 - 2023.09.26",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.200 - 2024.12.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.210 - 2024.12.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.211- 2024.12.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0003 朱雀仿宋｜Zhuque Fangsong/版本 V0.212- 2025.07.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZhuqueFangsong-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0004 寒蝉活仿宋｜内含：字体名称参考文档！/版本 V0.100 - 2024.05.20",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "ChillHuoFangSong-ConBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0005 QIJIC｜黄令東齐伋体(combo古籍复刻版)/版本 V0.0.1 - 2020.02.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-combo.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0005 QIJIC｜黄令東齐伋体(combo古籍复刻版)/版本 V0.0.2 - 2020.08.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-combo.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0005 QIJIC｜黄令東齐伋体(combo古籍复刻版)/版本 V0.0.3 - 2021.08.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-combo.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0005 QIJIC｜黄令東齐伋体(combo古籍复刻版)/版本 V0.0.4 - 2021.08.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-combo.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0006 QIJIFALLBACK｜黄令東齐伋体(fallback版)/版本 V0.0.1 - 2020.02.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-fallback.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0006 QIJIFALLBACK｜黄令東齐伋体(fallback版)/版本 V0.0.2 - 2020.08.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-fallback.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0006 QIJIFALLBACK｜黄令東齐伋体(fallback版)/版本 V0.0.3 - 2021.08.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-fallback.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0006 QIJIFALLBACK｜黄令東齐伋体(fallback版)/版本 V0.0.4 - 2021.08.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "qiji-fallback.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0007 寒蝉活宋体｜ChillHuoSong/版本 V1.000 - 2024.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "ChillHuoSong_F_Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V1.000 - 2023",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体_KingHwa_OldSong1.0.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V1.001 - 2023",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体_KingHwa_OldSong 1.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V1.005 - 2023",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体 v1.005.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V1.007 - 2023",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体v1.007.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V2.000 - 2024.04.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体2.0.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V2.001 - 2024.04.11",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体2.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V2.002 - 2024.04.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "京華老宋体2.002.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0008 京華老宋体｜京華老宋體｜KingHwaOldSong/版本 V3.000 - 2025.06.11",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "京華老宋体-GB印通表字形.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0009 汇文明朝体GBK｜Huiwen-MinchoGBK/版本 V1.001 - 2024.12.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文明朝体GBKv1.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0009 汇文明朝体GBK｜Huiwen-MinchoGBK/版本 V2021老版本",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "汇文明朝体.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0010 纳米老宋｜NanoOldSong-A/版本 V0.0 - 2024.11.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "NanoOldSongA-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0010 纳米老宋｜NanoOldSong-A/版本 V1.0 - 2025.03.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "NanoOldSongA-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0010 纳米老宋｜NanoOldSong-A/版本 V1.1 - 2025.03.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "NanoOldSongA-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0010 纳米老宋｜NanoOldSong-A/版本 V1.2 - 2025.04.19",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "NanoOldSongA-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0010 纳米老宋｜NanoOldSong-A/版本 V1.3 - 2025.05.01",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "NanoOldSongA-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0011 鼎猎宋刻体/版本 V1.0 - 2024.12.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "dingliesongtypeface20241217.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0012 崇羲篆体/V1.00 - 2022.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "chongxi_seal.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0013 全字庫說文解字/V1.000 - 2017.07.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "全字库说文解字.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0014 峄山碑篆体/V1.0 - 2022.08.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "峄山碑篆体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0015 青柳隶书｜青柳隷書SIMO2_T/V2.01 - 2013.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "aoyagireisyosimo_otf_2_01.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0016 台灣省教育部標準隸書｜教育部隸書/V3.0 - 2019.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "MoeLI(隸書3.0版1080724上網).ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0017 阿里妈妈刀隶体/V1.0 - 2023.05.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "AlimamaDaoLiTi-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0018 临海隶书/V1.0 - 2023.12.02",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "临海隶书.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0019 鼎猎客家体/V1.0 - 2024.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "dingliehakkafont.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0020 全字库正楷体｜TW-Kai/Version - 20190107",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "TaiWanQuanZiKuZhengKaiTi-2.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0020 全字库正楷体｜TW-Kai/Version - 20250718",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "TW-Kai-98_1.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0021 寒蝉正楷体｜Chillkai/Version 2.000 - 2023.06.01/ChillKai",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChillKai.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0021 寒蝉正楷体｜Chillkai/Version 2.000 - 2023.06.01/ChillKai_Big5",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChillKai_Big5.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0022 寒蝉活楷体｜ChillHuoKai｜寒蝉活楷体 Con｜ChillHuoKai Con/Version 1.000 - 2024.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "ChillHuoKai_ConBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0023 汇文正楷｜Huiwen-ZhengKai/Version 1.000（老版本）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文正楷.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0023 汇文正楷｜Huiwen-ZhengKai/Version 1.001 - 2024.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文正楷v1.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0024 汇迹正楷｜CooperZhengKai/Version 1.3 - 2025.3.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "CooperZhengKai-1.3.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0024 汇迹正楷｜CooperZhengKai/Version 1.4 - 2025.4.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "CooperZhengKai-1.4.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0025 阿里妈妈东方大楷/Version 1.006 - 2024.10.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "AlimamaDongFangDaKai-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0026 钟齐马善政毛笔楷书｜Ma Shan Zheng/Version 2.001 - 2019.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "MaShanZheng-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0027 玄冬楷书/Version 0.10 - 2023.11.11",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "XuandongKaishu.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0027 玄冬楷书/Version 0.11 - 2024.09.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "XuandongKaishu.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0028 有字库龙藏体｜Long Cang/Version 2.001 - 2019.05.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "LongCang-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0029 寒蝉龙藏楷书/Version 3.500 - 2024.01.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "ChillLongCangKaiShu_Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0029 寒蝉龙藏楷书/Version 3.520 - 2024.10.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "ChillLongCangKai_Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0030 仓耳周珂正大榜书",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "仓耳周珂正大榜书.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0031 寒蝉活仿楷｜内含：字体名称参考文档！/Version 0.100 - 2024.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "ChillHuoFangKai_F_ConBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0032 Klee One｜クレー One/Version 1.000 - 2021.06.23",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "KleeOne-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0033 霞鹜文楷｜LXGW WenKai/完整版（lxgw-wenkai）/Version 1.500 - 2024.09.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "LXGWWenKai-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0033 霞鹜文楷｜LXGW WenKai/完整版（lxgw-wenkai）/Version 1.520 - 2025.06.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "LXGWWenKai-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0033 霞鹜文楷｜LXGW WenKai/完整版（lxgw-wenkai）/Version 1.521 - 2025.07.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "LXGWWenKai-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0033 霞鹜文楷｜LXGW WenKai/简体中文版（lxgw-wenkai-gb）/Version 1.521 - 2025.07.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "LXGWWenKaiGB-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0033 霞鹜文楷｜LXGW WenKai/繁體中文版（lxgw-wenkai-tc）/Version 1.520 - 2025.06.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 6,
+      "sample": "LXGWWenKaiMonoTC-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0034 芫荽｜iansui｜Iansui/Version 1.012 - 2025.05.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Iansui-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0035 蒹葭楷F｜ChienChia F/Version 0.900 - 2025.07.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChienChia-F.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0036 あおぞら明朝｜晴空明朝｜AozoraMincho｜内含：字体名称参考文档！/Version 003.03 - 2012.12.26",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "AozoraMincho-bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0037 装甲明朝｜SoukouMincho/Version 1.00 - 2017.05.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "SoukouMincho.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0038 新愚公装甲宋｜新愚公装甲宋A｜新愚公装甲宋B/Version 1.00 - 2021.04.26",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "新愚公装甲宋A.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0039 香萃刻宋｜Xiangcui Kesong｜内含：字体名称参考文档！/以往版（含一般字宽）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "香萃刻宋002-20230301.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0039 香萃刻宋｜Xiangcui Kesong｜内含：字体名称参考文档！/最新版（字宽偏扁） - 2024.04.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "香萃刻宋（目前最新版）.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0040 香萃潮汐宋｜香萃潮汐宋 W15｜香萃潮汐宋 W40/V1.000 - 2024.06.29",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "香萃潮汐宋 W40.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0041 香萃打字机体｜香萃打字机体 W15｜香萃打字机体 W35｜香萃打字机体 W40/Version 1.000 - 2024",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "香萃打字机体 W15.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0042 汇文筑地五号明朝体",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "汇文築地五号明朝体1.0.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0043 又又意宋",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "又又意宋.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0044 あおさぎ｜青鹭明朝｜aosagiR/Version1.000 - 2023",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "aosagi.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0045 クラフト明朝｜Craft Mincho/Version1.00 - 2021.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "クラフト明朝.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0046 叁慕斜宋体｜Source-Sa3mSerifCN/V1.000 - 2020.05.29/otf",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "Source-Sa3mSerifCN-ExtraLight.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0046 叁慕斜宋体｜Source-Sa3mSerifCN/V1.000 - 2020.05.29/ttf",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "Source-Sa3mSerifCN-ExtraLight.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0047 江城斜宋体/Version 2.0 - 2020.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "江城斜宋体 100W.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0048 猫啃网文明宋/Version 1.2 - 2020.11.21",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "猫啃网文明宋-B.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0049 江城律动宋/Version 1.00 - 2020.10.04",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "江城律动宋.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0050 猫啃网烟波宋/Version 1.0 - 2020.11.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "猫啃网烟波宋-B.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0050 猫啃网烟波宋/Version 1.1 - 2020.12.02",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "猫啃网烟波宋-B.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0051 猫啃网臻雅宋/Version 1.06 - 2021.01.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "猫啃网臻雅宋1.06.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0052 源意明体/（斜体）Version2.03 - 2022.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "SrcMingItalBd.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0052 源意明体/（斜体）Version2.03 - 2022.05/可变字体（无极调节）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "SrcMingItal-VF.2.03.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0052 源意明体/（非斜体）Version - 2022.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "SrcMingBd.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0052 源意明体/（非斜体）Version - 2022.05/可变字体（无极调节）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "SrcMing-VF.2.03.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0053 新愚公拼搏体/Version1.0 - 2020.11.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "新愚公拼搏体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0054 得意黑/smiley-sans-v1.0.0-2022.11.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SmileySans-Oblique.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0054 得意黑/smiley-sans-v1.1.0-2023.01.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SmileySans-Oblique.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0054 得意黑/smiley-sans-v1.1.1-2023.01.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SmileySans-Oblique.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0054 得意黑/smiley-sans-v2.0.0-2024.02.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SmileySans-Oblique.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0054 得意黑/smiley-sans-v2.0.1-2024.02.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SmileySans-Oblique.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0055 江城月湖体/Version 2.0 - 2021.03.25/字体文件（TTF）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "江城月湖体 400W.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0056 江城斜黑体/Version 2.0 - 2020.09.26",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "江城斜黑体 100W.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0057 演示斜黑体/Version 1.0 - 2018.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Source-KeynoteartHans-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0058 猫啃网秀雅圆/Version 2.001 - 2020.10.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "猫啃网秀雅圆.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0059 江城律动圆/Version1.0 - 2020.10.04",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "江城律动圆.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0059 江城律动圆/Version1.2 - 2021.10.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "江城律动圆.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0060 江城律动黑/Version 1.0 - 2020.10.03",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "江城律动黑.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0061 舟方日明体｜Sthginkra/Version - 2020.12.19（OTF格式）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Sthginkra.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0061 舟方日明体｜Sthginkra/Version - 2020.12.21（TTF格式）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Sthginkra-autohint.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0062 舟游黑｜ArknightSans Oblique/Version - 2020.12.19",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ArknightSans.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0063 精品點陣體7×7｜BoutiqueBitmap7×7/V1.7 - 2023.11.11",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "BoutiqueBitmap7x7_1.7.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0064 精品點陣體9×9｜BoutiqueBitmap9×9/变化字型 V1.00 - 2023.10",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 5,
+      "sample": "BoutiqueBitmap9x9_3D.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0064 精品點陣體9×9｜BoutiqueBitmap9×9/常规字型 V1.90 - 2024.02.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "BoutiqueBitmap9x9_1.9.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0064 精品點陣體9×9｜BoutiqueBitmap9×9/常规字型 V1.90 - 2024.02.12/粗體加１格字間版本",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "BoutiqueBitmap9x9_Bold_1.9.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0064 精品點陣體9×9｜BoutiqueBitmap9×9/常规字型 V1.92 - 2025.01.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "BoutiqueBitmap9x9_1.92.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0064 精品點陣體9×9｜BoutiqueBitmap9×9/常规字型 V1.92 - 2025.01.16/粗體加１格字間版本",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "BoutiqueBitmap9x9_Bold_1.92.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0065 寒蝉点阵体｜Chill Bitmap/V2.400 - 2022.09.22（此时16px还没出，存档用，建议安装最新版）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChillBitmap7x.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0065 寒蝉点阵体｜Chill Bitmap/V2.502 - 2024.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "ChillBitmapSE_16px.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）10px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-10px-monospaced-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）10px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-10px-proportional-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）12px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-12px-monospaced-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）12px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-12px-proportional-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）16px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-16px-monospaced-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（OTF）16px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-16px-proportional-ja.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）10px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-10px-monospaced-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）10px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-10px-proportional-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）12px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-12px-monospaced-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）12px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-12px-proportional-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）16px-monospaced-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-16px-monospaced-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0066 方舟像素字体｜Ark Pixel/版本 V2025.08.24/（TTF）16px-proportional-V2025.08.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ark-pixel-16px-proportional-ja.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0067 文泉驿点阵宋体/版本 V1.0.0 - 2023.10.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 5,
+      "sample": "WenQuanYi Bitmap Song 12px.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0068 点点像素字体｜Dotted Songti/V0.1 - 2022.12.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "DottedSongtiCircleRegular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0069 长坂点宋 12｜ChangBanDianSong-12/V1.0 - 2025.07.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChangBanDianSong-12.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0069 长坂点宋 12｜ChangBanDianSong-12/V1.2 - 2025.08.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChangBanDianSong-12.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0070 长坂点宋 16｜ChangBanDianSong-16/V0.1 - 2025.08.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChangBanDianSong-16.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0071 凤凰点阵体｜VonwaonBitmap/V1.02 - 2022.05.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "VonwaonBitmap-12px.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0072 Silver/V2025.1.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Silver.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0073 Unifont/V16.0.04 - 2025.05.31",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "unifont-16.0.04.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0074 仓耳非白｜TsangerFeiBai/V1.000 - 2020.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 5,
+      "sample": "仓耳非白W01.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0075 ロックンロール One｜RocknRoll One/V1.000 - 2021.01.20",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "RocknRollOne-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0075 ロックンロール One｜RocknRoll One/V1.001 - 2021.03.01",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "RocknRollOne-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0075 ロックンロール One｜RocknRoll One/V1.100 - 2021.09.04",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "RocknRollOne-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0076 标小智龙珠体/V1.000 - 2023.02",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "LogoSCLongZhuTi-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0077 猫啃珠圆体/V1.000 - 2023.02",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "猫啃珠圆体 MaokenZhuyuanTi.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0078 大宝桃桃体/V1.000 - 2023.10.01",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "大宝桃桃体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0079 ポッタ｜Potta One/V1.000 - 2020.12.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "FZ-PottaOne-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0080 猫猫朋友体（2字形）/（普通版）猫猫朋友体改二 V2.077 - 2020.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Nyashi.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0080 猫猫朋友体（2字形）/（普通版）猫猫朋友体改二 V2.084 - 2021.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "猫猫朋友体改二.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0080 猫猫朋友体（2字形）/（爱心版）猫猫朋友体 V2.077 - 2020.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Nyashi_Friends.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0080 猫猫朋友体（2字形）/（爱心版）猫猫朋友体 V2.080 - 2021.05",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "猫猫朋友体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0081 ポプらむ☆キュート｜PopRumCute/V1.00 - 2017.06",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "PopRumCute.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0082 id_ぽっぷまる｜id_Poppumaru/加粗款futomaru（V401-2021.02.07）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "futomaru401.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0082 id_ぽっぷまる｜id_Poppumaru/常规款maru（V401-2021.02.17）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "maru401.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0083 えるまー｜ElmerFont/V1.10 - 2008",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "ElmerFont.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0084 呆萌手写体/V2.0.0 - 2025.07.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0084 呆萌手写体/V2.1.0 - 2025.09.04",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Dymon-ShouXieTi.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0085 小可奶酪体/V1.000 - 2022.05.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "小可奶酪体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0086 文心喜乐体",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "文心喜乐体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0087 刘欢卡通手书",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "刘欢卡通手书1.5.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0088 字体视界法棍体",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ZTSJ-BaguetteFont-1.00-20190716183245.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0089 辰宇落雁體｜Chenyuluoyan/（等宽版）Version 1.0 - 2022.09.03",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChenYuluoyan-Thin-Monospaced.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0089 辰宇落雁體｜Chenyuluoyan/（非等宽版）Version 2.0 - 2025.02.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ChenYuluoyan-2.0-Thin.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0090 栗壳坚坚体/Version 2.0 - 2025.2.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "LikeJianJianTi-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0091 荷塘月色手写体/Version 1.0 - 2025.1.1",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "荷塘月色手写体+Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0092 品如手写体/Version 1.0 - 2021.8.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "品如手写体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0093 云峰寒蝉体｜YFHCT/Version 2.0 - 2024.12.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "云峰寒蝉体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0094 隨峰體/Version 0.102 - 2025.03.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ThePeakFontBeta_V0_102.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0095 隨峰體Plus｜随峰体Plus/Version 1.001 - 2025.03.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "ThePeakFontPlus_V1_001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0096 cjkFonts 全濑体/Version 1.11 - 2020.07.08",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "cjkFonts_allseto_v1.11.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0097（圆润）清松手写体1｜ 清松手寫體1｜JasonHandwriting1",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "JasonHandwriting1.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0098（秀气）清松手写体2｜ 清松手寫體2｜JasonHandwriting2",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "JasonHandwriting2.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0099（呆萌）清松手写体3｜ 清松手寫體3｜JasonHandwriting3",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "JasonHandwriting3.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0100（POP）清松手写体4｜ 清松手寫體4｜JasonHandwriting4",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "JasonHandwriting4.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0101 cjkFonts 手写4/Version 1.01 - 2025.03.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "cjkfonts_handingwriting4_V1_01.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0102（行楷）清松手写体5｜ 清松手寫體5｜JasonHandwriting5",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "JasonHandwriting5.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0103（Q萌）清松手写体6｜ 清松手寫體6｜JasonHandwriting6",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "JasonHandwriting6.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0104（飘逸）清松手写体7｜ 清松手寫體7｜JasonHandwriting7",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "JasonHandwriting7.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0105（随性）清松手写体8｜ 清松手寫體8｜JasonHandwriting8",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "JasonHandwriting8.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0106 杨任东竹石体/Version 1.23 - 2017.04.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "杨任东竹石体-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0107 悠哉字体/Version 0.860 - 2020.10.01",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "Yozai-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0107 悠哉字体/Version 0.868 - 2025.09.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "Yozai-Light.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0108 Acy｜Acy手写体/V1.6 - 2022.03.20",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "Acy-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0109 写意体｜Written/V0.002 - 2025.08.26",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "YShiWritten-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0110 快去写作业CJK｜CEF Fonts CJK/Version 2.25 - 2024.06.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "CEFFontsCJK-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0110 快去写作业CJK｜CEF Fonts CJK/Version 2.26 - 2024.10.27",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "CEFFontsCJK-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0111 有梦体/V0.9.0.1 - 2025.08.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "YomengScript.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0112 手书体｜智勇手书体",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "手书体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0113 素材集市康康体/V3.001 - 2022.01.07",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "素材集市康康体3.001.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0114 瑞美加张清平硬笔楷书/V1.0 - 2022.04.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "瑞美加张清平硬笔楷书.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0115 瑞美加张清平硬笔行书/V1.1 - 2022.02.19",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "瑞美加张清平硬笔行书.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0116 鼎猎珠海体20240903",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "dingliezhuhaifont (20240831更新版).ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0117 鼎猎西大体20250331",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "dingliexidafont (20250329V2).ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0118 霞鹜漫黑/V1.003 - 2025.09.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "LXGWMarkerGothic-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0119 沐瑶软笔手写体｜Muyao-Softbrush/V1.00 - 2021.06.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "Muyao-Softbrush.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0120 沐瑶随心手写体｜MuyaoPleased/V2.00 - 2021.06.28",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "沐瑶随心手写体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0121 阿朱泡泡体/V1.9 - 2019",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "阿朱泡泡体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0122 也字工厂小石头",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "也字工厂小石头.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/01【Static Super OTC】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "SourceHanSerif.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/02【All Variable Fonts (OTF, TTF, OTC, WOFF2)】/OTC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "SourceHanSerif-VF.otf.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/02【All Variable Fonts (OTF, TTF, OTC, WOFF2)】/OTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "SourceHanSerif-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/02【All Variable Fonts (OTF, TTF, OTC, WOFF2)】/OTF/Subset",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "SourceHanSerifCN-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/02【All Variable Fonts (OTF, TTF, OTC, WOFF2)】/TTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "SourceHanSerif-VF.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/02【All Variable Fonts (OTF, TTF, OTC, WOFF2)】/TTF/Subset",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "SourceHanSerifCN-VF.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/03【All Static Language Specific OTCs】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerif-Bold.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/04【All Static Language Specific OTFs】/Japanese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerif-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/04【All Static Language Specific OTFs】/Korean",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifK-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/04【All Static Language Specific OTFs】/SimplifiedChinese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifSC-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/04【All Static Language Specific OTFs】/TraditionalChinese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifTC-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/04【All Static Language Specific OTFs】/TraditionalChineseHK",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifHC-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/05【All Static Region Specific Subset OTFs】/CN",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifCN-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/05【All Static Region Specific Subset OTFs】/HK",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifHK-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/05【All Static Region Specific Subset OTFs】/JP",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifJP-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/05【All Static Region Specific Subset OTFs】/KR",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifKR-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Adobe版）Version2.003 - 2024.07.31/05【All Static Region Specific Subset OTFs】/TW",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "SourceHanSerifTW-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/01【Static Super OTC】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "NotoSerifCJK.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/02【All Variable OTF｜OTC】【VF】/OTC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "NotoSerifCJK-VF.otf.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/02【All Variable OTF｜OTC】【VF】/OTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "NotoSerifCJKhk-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/02【All Variable OTF｜OTC】【VF】/OTF/Subset",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "NotoSerifHK-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/03【All Variable TTF｜OTC】【VF】/OTC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 1,
+      "sample": "NotoSerifCJK-VF.ttf.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/03【All Variable TTF｜OTC】【VF】/TTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "NotoSerifCJKhk-VF.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/03【All Variable TTF｜OTC】【VF】/TTF/Subset",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 5,
+      "sample": "NotoSerifHK-VF.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/04【All Static Language Specific OTCs】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJK-Black.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/05【All Static Language Specific OTFs】/Japanese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJKjp-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/05【All Static Language Specific OTFs】/Korean",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJKkr-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/05【All Static Language Specific OTFs】/SimplifiedChinese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJKsc-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/05【All Static Language Specific OTFs】/TraditionalChinese",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJKtc-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/05【All Static Language Specific OTFs】/TraditionalChineseHK",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifCJKhk-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/06【All Static Region Specific Subset OTFs】/HK",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifHK-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/06【All Static Region Specific Subset OTFs】/JP",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifJP-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/06【All Static Region Specific Subset OTFs】/KR",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifKR-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/06【All Static Region Specific Subset OTFs】/SC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifSC-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0123 思源宋体｜NotoSerifCJK｜SourceHanSerif/（Google版）Version2.003 - 2024.07.31/06【All Static Region Specific Subset OTFs】/TC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 7,
+      "sample": "NotoSerifTC-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/01【OTF】/ShangguSerif",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerif-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/01【OTF】/ShangguSerifFANTI【简转繁版】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWST-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/01【OTF】/ShangguSerifJP",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWJP-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/01【OTF】/ShangguSerifSC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWSC-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/01【OTF】/ShangguSerifTC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWTC-Bold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/02【OTC】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ShangguSerif-Bold.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/03【TTF】/ShangguSerif",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerif-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/03【TTF】/ShangguSerifFANTI【简转繁版】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWST-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/03【TTF】/ShangguSerifJP",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWJP-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/03【TTF】/ShangguSerifSC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWSC-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/03【TTF】/ShangguSerifTC",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 14,
+      "sample": "ShangguSerifHWTC-Bold.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/04【TTC】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ShangguSerif-Bold.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/05【可变字体】【OTF】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 10,
+      "sample": "ShangguSerif-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/06【可变字体】【TTF】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 10,
+      "sample": "ShangguSerif-VF.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0124 尙古明体｜尙古明體｜Shanggu Serif/07【可变字体】【OTC TTC】",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "ShangguSerif-VF.otf.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（TTC合并版）（OTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerif-Black.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（TTC合并版）（TTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerif-Black.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（TTC合并版）（VF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "EarlySummerSerif-VF.otf.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（屏阅版TTF）（TTC合并版）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "EarlySummerSerif-Screen.ttc"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（屏阅版TTF）（标准版）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "EarlySummerSerif-Screen.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（屏阅版TTF）（简转繁版）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "EarlySummerSerifST-Screen.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（标准版）（OTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerif-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（标准版）（TTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerif-Black.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（标准版）（VF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "EarlySummerSerif-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（简转繁版）（OTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerifST-Black.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（简转繁版）（TTF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "EarlySummerSerifST-Black.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0125 初夏明朝｜Early Summer Serif Screen/（简转繁版）（VF）V1.006 - 2025.10.15",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "EarlySummerSerifST-VF.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0126 全字庫正宋體｜TW-Sung/V11404.01 - 2025.01.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "TW-Sung-98_1.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0126 全字庫正宋體｜TW-Sung/V11409.01 - 2025.09.30",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "TW-Sung-98_1.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/V8.10 - 2024.04.20",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "I.Ming-8.10.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/5.00",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "I.Ming-5.00.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/5.10",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "I.Ming-5.10.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/6.00",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "I.Ming-6.00.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/6.10",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "I.Ming-6.10.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/6.11",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "I.Ming-6.11.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/6.12",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "I.Ming-6.12.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/7.00",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "I.Ming-7.00.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/7.01",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "I.Ming-7.01.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0127 一點明體｜I.Ming/历史版本/8.00",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 6,
+      "sample": "I.Ming-8.00.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0128 仙人掌明體｜Cactus Classical Serif/V1.005 - 2025.08.29",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "CactusClassicalSerif-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0129 霞鹜致宋｜LxgwZhiSong/V0.507 - 2025.09.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "LXGWZhiSongCL.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0130 霞鹜新致宋｜LXGWNeoZhiSong/V1.041 - 2025.10.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "LXGWNeoZhiSong.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0130 霞鹜新致宋｜LXGWNeoZhiSong/V1.044 - 2025.11.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 2,
+      "sample": "LXGWNeoZhiSong.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0131 源古宋体｜YuanGuSong-TGC/V2025.04",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "源古宋體-F.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0132 香萃等粗宋｜XiangcuiDengcusong/V1.0 - 2024.12.21",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "XiangcuiDengcusong.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0133 屏显臻宋/V1.10 - 2024.02.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "屏显臻宋.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0134 TRW UD明朝｜TRW UDMincho/V2024.12.18",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "TRWUDMincho-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0134 TRW UD明朝｜TRW UDMincho/V老版本",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "TRWUDMincho-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0135 霞鹜铭心宋｜LxgwHeartSerif/V1.011 - 2024.08.23",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "commercial-free",
+      "count": 3,
+      "sample": "LXGWHeartSerif.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0136 空心晴宋体｜空心晴明體/V1.0.0 - 11.22",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SkyHeartClearSerifSC-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0136 空心晴宋体｜空心晴明體/V1.0.1 - 11.24",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SkyHeartClearSerifSC-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0137 司源赢宋｜CorpSrcWinSong/V0.300 - 2025.04.12/TTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "CorpSrcWinSong-slim.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0138 南西初夏宋｜iNanxiChuxiasong/V1.000 - 2025",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "南西初夏宋-简繁.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0139 寒蝉端黑宋｜ChillDuanHeiSong/V1.2 - 2023.10/（寒蝉端黑宋Pro｜ChillDuanHeiSongPro）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "ChillDuanHeiSongProJP_Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0139 寒蝉端黑宋｜ChillDuanHeiSong/V1.2 - 2023.10/（寒蝉端黑宋｜ChillDuanHeiSong）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 13,
+      "sample": "ChillDuanHeiSongBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(CC版) V1.7 - 2023.10",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 12,
+      "sample": "ChillJinshuSongCCBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(GB版) V2.0 - 2023.10.16/寒蝉锦书宋GB/otf",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 12,
+      "sample": "ChillJinshuSongBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(Pro版) V2.0 - 2023.10.16/寒蝉锦书宋Pro/otf",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 3,
+      "sample": "ChillJinshuSongPro_Italic.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(TC版) V1.0 - 2023.10",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 12,
+      "sample": "ChillJinshuSongTCBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(日版) V1.0 - 2023.10/寒蝉锦书宋B1 V1.5 - 2023.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ChillJinshuMinchoBBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(日版) V1.0 - 2023.10/寒蝉锦书宋B2 V1.5 - 2023.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 7,
+      "sample": "ChillJinshuMinchoBSBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0140 寒蝉锦书宋/(日版) V1.0 - 2023.10/寒蝉锦书明朝JP V1.0 - 2023.09",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 12,
+      "sample": "ChillJinshuMinchoJPBold.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0141 思印宋｜SiyinSong/V1.00 - 2025.11.14",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "SiyinSong-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0142 （打字油印字体）朝华打字机｜朝華打字機/old - 2026.03.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "朝華打字機.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0142 （打字油印字体）朝华打字机｜朝華打字機/V1.0 - 2026.03.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "朝華打字機.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0143 （打字油印字体）油茶馓子体｜油茶饊子體/old - 2026.03.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "油茶饊子體.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0143 （打字油印字体）油茶馓子体｜油茶饊子體/V1.0 - 2026.03.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "油茶饊子體.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0144 （打字油印字体）迫真打字油印体｜迫真打字油印體/old - 2026.03.13",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "迫真打字油印體.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0144 （打字油印字体）迫真打字油印体｜迫真打字油印體/V1.0 - 2026.03.17",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "迫真打字油印體.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0145 朝华标题｜朝华标题A｜朝华标题B/old",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "朝華標題A.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0145 朝华标题｜朝华标题A｜朝华标题B/V1.001 - 2026.03.16",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "朝華標題A.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0146 香萃积雪宋｜XIANGCUIJIXUESONG/V1.0 - 2026.01.25",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "XIANGCUIJIXUESONG Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0147 猫啃网扛重族 宋｜内含：字体名称参考文档！/V1.001 - 2021.07.11（猫啃网版）",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "猫啃网扛重族宋(完整版).ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0147 猫啃网扛重族 宋｜内含：字体名称参考文档！/V1.001 - 2021.08.11（Github版）/OTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "MaokenHeavyLabourer-Ming-Regular.otf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0147 猫啃网扛重族 宋｜内含：字体名称参考文档！/V1.001 - 2021.08.11（Github版）/TTF",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 2,
+      "sample": "MaokenHeavyLabourer-Ming-Regular.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0148 源界明朝｜Genkaimincho",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "源界明朝体.ttf"
+    },
+    {
+      "category": "design-assets",
+      "path": "design-assets/song-display/0149 新愚公峥嵘体宋体版/V1.20 - 2020.11.03",
+      "tags": [
+        "zh-song-display",
+        "editorial",
+        "poster"
+      ],
+      "license": "check-license",
+      "count": 1,
+      "sample": "新愚公峥嵘体宋体版.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/fangzheng-gov",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "check-license",
+      "count": 10,
+      "sample": "方正仿宋_GBK.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/lxgw-wenkai-gb",
+      "tags": [
+        "editorial",
+        "zh-kai",
+        "screen",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 6,
+      "sample": "LXGWWenKaiGB-Light.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/noto-serif",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "ofl-1.1",
+      "count": 4,
+      "sample": "NotoSerif-Bold.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/office-common",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "check-license",
+      "count": 360,
+      "sample": "Adobe Ming Std-Light.otf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/plangothic",
+      "tags": [
+        "cjk-ext-fallback",
+        "rare-chars",
+        "ancient-zh",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 2,
+      "sample": "PlangothicP1-Regular.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/source-han-serif-sc",
+      "tags": [
+        "editorial",
+        "zh-serif",
+        "cjk",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 7,
+      "sample": "SourceHanSerifCN-Bold.otf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/source-serif-4",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "ofl-1.1",
+      "count": 14,
+      "sample": "SourceSerif4-Black.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/stix-two",
+      "tags": [
+        "academic",
+        "math",
+        "latex",
+        "typst",
+        "serif",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 9,
+      "sample": "STIXTwoMath-Regular.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/times-new-roman",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "check-license",
+      "count": 4,
+      "sample": "times.ttf"
+    },
+    {
+      "category": "doc-editorial",
+      "path": "doc-editorial/zh-standard",
+      "tags": [
+        "document",
+        "editorial",
+        "office"
+      ],
+      "license": "check-license",
+      "count": 11,
+      "sample": "LXGWWenKaiGBScreen.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/geist",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 27,
+      "sample": "Geist-Black.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/google-sans-flex",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 1,
+      "sample": "GoogleSansFlexVariable[ROND,opsz,slnt,wdth,wght].ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/harmonyos-sans-sc",
+      "tags": [
+        "ui",
+        "zh-sans",
+        "system",
+        "commercial-free"
+      ],
+      "license": "ofl-1.1",
+      "count": 48,
+      "sample": "HarmonyOS_Sans_Black.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/ibm-plex-sans",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 16,
+      "sample": "IBMPlexSans-Bold.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/inter",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 18,
+      "sample": "Inter-Black.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/misans",
+      "tags": [
+        "ui",
+        "zh-sans",
+        "system",
+        "commercial-free"
+      ],
+      "license": "ofl-1.1",
+      "count": 21,
+      "sample": "MiSans VF.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/mona-sans",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 200,
+      "sample": "MonaSans-Black.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/mozilla-type",
+      "tags": [
+        "ui",
+        "sans",
+        "web",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 32,
+      "sample": "MozillaHeadline-Bold.ttf"
+    },
+    {
+      "category": "ui-sans",
+      "path": "ui-sans/source-han-sans-sc",
+      "tags": [
+        "ui",
+        "zh-sans",
+        "cjk",
+        "ofl-1.1"
+      ],
+      "license": "ofl-1.1",
+      "count": 8,
+      "sample": "SourceHanSansCN-Bold.otf"
+    }
+  ]
+}

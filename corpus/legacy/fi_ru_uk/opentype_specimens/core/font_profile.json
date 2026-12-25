@@ -1,0 +1,21 @@
+{
+  "main": [
+    "Source Serif 4",
+    "京華老宋体-GB印通表字形",
+    "Source Han Serif",
+    "FZNew ShuSong-Z10S"
+  ],
+  "heading": [
+    "Source Serif 4",
+    "FZXiaoBiaoSong-B05S",
+    "Source Han Serif"
+  ],
+  "quote": [
+    "Source Serif 4",
+    "Zhuque Fangsong (technical preview)",
+    "Source Han Serif"
+  ],
+  "code": [
+    "DejaVu Sans Mono"
+  ]
+}
